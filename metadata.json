@@ -1,0 +1,6 @@
+{
+  "name": "Ghidul Îngrijitoarei Landing Page",
+  "description": "Landing page digitală pentru ghidul îngrijitoarei în străinătate",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
