@@ -15,7 +15,21 @@ import {
   MessageSquare,
   Calendar,
   ArrowRight,
-  Timer
+  Timer,
+  FileText,
+  Activity,
+  Brain,
+  Utensils,
+  Pill,
+  AlertTriangle,
+  Sun,
+  CheckCircle2,
+  Wallet,
+  HelpCircle,
+  ShieldAlert,
+  Gift,
+  Globe,
+  LifeBuoy
 } from 'lucide-react';
 
 import {
@@ -55,18 +69,28 @@ const galleryBlocks = [
 ];
 
 const modules = [
-  { id: 'm1', title: 'Pregătirea Înainte de Plecare', desc: 'Documente, ce să iei cu tine, pregătire mentală pentru prima săptămână.', icon: Compass, color: 'bg-[#0F5C56]/10 text-[#0F5C56] border-[#0F5C56]/20' },
-  { id: 'm2', title: 'Tipuri de Contract și Ce Să Ceri', desc: 'Convieţuire vs. cu ore, ce trebuie clarificat înainte de a accepta.', icon: BookOpen, color: 'bg-[#0F5C56]/10 text-[#0F5C56] border-[#0F5C56]/20' },
-  { id: 'm3', title: 'Mobilizare în Siguranță', desc: 'Transferuri pat-scaun, prevenirea căderilor și a escarelor, fără să te accidentezi.', icon: HeartHandshake, color: 'bg-[#7A9B76]/15 text-[#0F5C56] border-[#7A9B76]/30' },
-  { id: 'm4', title: 'Demență și Alzheimer', desc: 'Comunicare, gestionarea agitației, rutine zilnice, siguranță în casă.', icon: Heart, color: 'bg-[#C1793A]/10 text-[#C1793A] border-[#C1793A]/20' },
-  { id: 'm5', title: 'Alimentație și Hidratare', desc: 'Diete pentru diabet, disfagie, hipertensiune — explicate simplu.', icon: Sparkles, color: 'bg-[#C1793A]/10 text-[#C1793A] border-[#C1793A]/20' },
-  { id: 'm6', title: 'Siguranța Administrării Medicamentelor', desc: 'Reguli generale de siguranță — material educativ, nu înlocuiește personalul medical.', icon: ShieldCheck, color: 'bg-[#0F5C56]/10 text-[#0F5C56] border-[#0F5C56]/20' },
-  { id: 'm7', title: 'Gestionarea Urgențelor', desc: 'Semne de AVC, cădere — ce faci în primele minute.', icon: Zap, color: 'bg-[#C1793A]/10 text-[#C1793A] border-[#C1793A]/20' },
-  { id: 'm8', title: 'Igiena Persoanei Îngrijite', desc: 'Baie, schimbare, prevenirea infecțiilor, păstrarea demnității persoanei.', icon: Users, color: 'bg-[#0F5C56]/10 text-[#0F5C56] border-[#0F5C56]/20' },
-  { id: 'm9', title: 'Sănătatea Ta Emoțională', desc: '"Sindromul Italia", izolarea, burnout-ul — cum te protejezi.', icon: Award, color: 'bg-[#C1793A]/10 text-[#C1793A] border-[#C1793A]/20' },
-  { id: 'm10', title: 'Comunicarea cu Familia Angajatoare', desc: 'Cum negociezi, ceri o zi liberă, gestionezi un conflict.', icon: MessageSquare, color: 'bg-[#0F5C56]/10 text-[#0F5C56] border-[#0F5C56]/20' },
-  { id: 'm11', title: 'Timpul Liber și Legătura cu Casa', desc: 'Organizarea timpului tău, apeluri video, gestionarea distanței de familie.', icon: Calendar, color: 'bg-[#C1793A]/10 text-[#C1793A] border-[#C1793A]/20' },
-  { id: 'm12', title: 'Checklist Final și Planificarea Întoarcerii', desc: 'Rezumat rapid, economisire, resurse utile pentru pasul următor.', icon: CheckCircle, color: 'bg-[#7A9B76]/15 text-[#0F5C56] border-[#7A9B76]/30' }
+  { id: 'm1', chapter: '01', title: 'Înainte de Plecare', desc: 'Documente, ce să iei cu tine, pregătire mentală și bugetul primelor luni.', icon: Compass, bgGradient: 'from-[#0F5C56]/20 to-[#0F5C56]/5', iconColor: 'text-[#0F5C56]', border: 'border-[#0F5C56]/20' },
+  { id: 'm2', chapter: '02', title: 'Tipuri de Contract de Muncă', desc: 'Convieţuire (live-in) vs. cu ore, clauze esențiale și ce să clarifici înainte.', icon: FileText, bgGradient: 'from-[#C1793A]/20 to-[#C1793A]/5', iconColor: 'text-[#C1793A]', border: 'border-[#C1793A]/20' },
+  { id: 'm3', chapter: '03', title: 'Mobilizare în Siguranță', desc: 'Transferuri pat-scaun, prevenirea căderilor și a escarelor fără dureri de spate.', icon: Activity, bgGradient: 'from-[#7A9B76]/25 to-[#7A9B76]/5', iconColor: 'text-[#3E633A]', border: 'border-[#7A9B76]/30' },
+  { id: 'm4', chapter: '04', title: 'Demență și Alzheimer', desc: 'Comunicare eficientă, gestionarea agitației, rutine zilnice și siguranță.', icon: Brain, bgGradient: 'from-[#C1793A]/20 to-[#C1793A]/5', iconColor: 'text-[#C1793A]', border: 'border-[#C1793A]/20' },
+  { id: 'm5', chapter: '05', title: 'Alimentație și Hidratare', desc: 'Hidratare, diete speciale (diabet, disfagie) și stimularea apetitului fără forțare.', icon: Utensils, bgGradient: 'from-[#7A9B76]/25 to-[#7A9B76]/5', iconColor: 'text-[#3E633A]', border: 'border-[#7A9B76]/30' },
+  { id: 'm6', chapter: '06', title: 'Siguranța Medicamentelor', desc: 'Organizare cu cutie dozatoare, verificarea datelor și prevenirea greșelilor.', icon: Pill, bgGradient: 'from-[#0F5C56]/20 to-[#0F5C56]/5', iconColor: 'text-[#0F5C56]', border: 'border-[#0F5C56]/20' },
+  { id: 'm7', chapter: '07', title: 'Gestionarea Urgențelor', desc: 'Semne de AVC, infarct, căderi, convulsii și utilizarea trusei de prim ajutor.', icon: AlertTriangle, bgGradient: 'from-amber-500/20 to-amber-500/5', iconColor: 'text-amber-700', border: 'border-amber-500/30' },
+  { id: 'm8', chapter: '08', title: 'Igiena Persoanei Îngrijite', desc: 'Baie, schimbarea scutecelor, prevenirea infecțiilor și păstrarea demnității.', icon: Sparkles, bgGradient: 'from-[#0F5C56]/20 to-[#0F5C56]/5', iconColor: 'text-[#0F5C56]', border: 'border-[#0F5C56]/20' },
+  { id: 'm9', chapter: '09', title: 'Sănătatea Ta Emoțională', desc: 'Prevenirea "Sindromului Italia", izolarea, burnout-ul și tehnici de reducere a stresului.', icon: Sun, bgGradient: 'from-[#C1793A]/20 to-[#C1793A]/5', iconColor: 'text-[#C1793A]', border: 'border-[#C1793A]/20' },
+  { id: 'm10', chapter: '10', title: 'Comunicarea cu Familia', desc: 'Cum ceri zile libere, gestionezi conflictele și negociezi salariul sau orele.', icon: MessageSquare, bgGradient: 'from-[#0F5C56]/20 to-[#0F5C56]/5', iconColor: 'text-[#0F5C56]', border: 'border-[#0F5C56]/20' },
+  { id: 'm11', chapter: '11', title: 'Timpul Liber și Legătura cu Casa', desc: 'Organizarea zilelor libere, legătura cu familia din țară și rutina proprie.', icon: Calendar, bgGradient: 'from-[#7A9B76]/25 to-[#7A9B76]/5', iconColor: 'text-[#3E633A]', border: 'border-[#7A9B76]/30' },
+  { id: 'm12', chapter: '12', title: 'Planificarea Întoarcerii și Banilor', desc: 'Economisire lunară, pensie, contribuții UE și pregătirea reintegrării.', icon: Wallet, bgGradient: 'from-[#0F5C56]/20 to-[#0F5C56]/5', iconColor: 'text-[#0F5C56]', border: 'border-[#0F5C56]/20' },
+  { id: 'm13', chapter: '13', title: 'Întrebări Frecvente la Început', desc: 'Răspunsuri la temerile obișnuite: adaptare, ostilitate, sarcini necontractuale.', icon: HelpCircle, bgGradient: 'from-[#C1793A]/20 to-[#C1793A]/5', iconColor: 'text-[#C1793A]', border: 'border-[#C1793A]/20' },
+  { id: 'm14', chapter: '14', title: 'Glosar de Termeni Utili', desc: 'Dicționar practic de termeni din Italia, Spania și Franța (Badante, Colf, CCNL).', icon: BookOpen, bgGradient: 'from-[#0F5C56]/20 to-[#0F5C56]/5', iconColor: 'text-[#0F5C56]', border: 'border-[#0F5C56]/20' },
+  { id: 'm15', chapter: '15', title: '10 Greșeli Frecvente la Început', desc: 'Cele mai comune greșeli ale îngrijitoarelor la început și cum să le eviți.', icon: ShieldAlert, bgGradient: 'from-amber-500/20 to-amber-500/5', iconColor: 'text-amber-700', border: 'border-amber-500/30' },
+  { id: 'm16', chapter: '16', title: 'Construirea Încrederii din Prima Zi', desc: 'Cum câștigi încrederea persoanei îngrijite și a familiei prin gesturi mici.', icon: HeartHandshake, bgGradient: 'from-[#7A9B76]/25 to-[#7A9B76]/5', iconColor: 'text-[#3E633A]', border: 'border-[#7A9B76]/30' },
+  { id: 'm17', chapter: '17', title: 'Sărbătorile Departe de Casă', desc: 'Gestionarea sărbătorilor, a dorului de casă și crearea de mici ritualuri.', icon: Gift, bgGradient: 'from-[#C1793A]/20 to-[#C1793A]/5', iconColor: 'text-[#C1793A]', border: 'border-[#C1793A]/20' },
+  { id: 'm18', chapter: '18', title: 'Diferențe Culturale', desc: 'Obiceiuri specifice și reguli nescrise din Italia, Spania și Franța.', icon: Globe, bgGradient: 'from-[#0F5C56]/20 to-[#0F5C56]/5', iconColor: 'text-[#0F5C56]', border: 'border-[#0F5C56]/20' },
+  { id: 'm19', chapter: '19', title: 'Resurse Utile', desc: 'Organizații de sprijin, comunitatea românească, servicii consulare și linii d\'ajutor.', icon: LifeBuoy, bgGradient: 'from-[#7A9B76]/25 to-[#7A9B76]/5', iconColor: 'text-[#3E633A]', border: 'border-[#7A9B76]/30' },
+  { id: 'm20', chapter: '20', title: 'Situații Frecvente de Întâlnit', desc: 'Scenarii reale din munca zilnică și cum să reacționezi în mod corect.', icon: Users, bgGradient: 'from-[#0F5C56]/20 to-[#0F5C56]/5', iconColor: 'text-[#0F5C56]', border: 'border-[#0F5C56]/20' },
+  { id: 'm21', chapter: '21', title: 'Cuvinte pentru Zilele Grele', desc: 'Gânduri de încurajare și sprijin moral pentru momentele când te simți singură.', icon: Heart, bgGradient: 'from-[#C1793A]/20 to-[#C1793A]/5', iconColor: 'text-[#C1793A]', border: 'border-[#C1793A]/20' },
+  { id: 'm22', chapter: '22', title: 'Checklist Final și Resurse', desc: 'Lista completă de verificare înainte de plecare, siguranță zilnică și drepturi.', icon: CheckCircle2, bgGradient: 'from-[#7A9B76]/25 to-[#7A9B76]/5', iconColor: 'text-[#3E633A]', border: 'border-[#7A9B76]/30' }
 ];
 
 const targets = [
@@ -124,7 +148,7 @@ function UpsellModal({ isOpen, onAccept, onDecline }: { isOpen: boolean; onAccep
             onClick={onAccept}
             className="w-full py-3.5 bg-[#C1793A] hover:bg-[#a8662e] text-white font-bold rounded-2xl text-sm uppercase tracking-wide cursor-pointer transition-all shadow-md"
           >
-            Da, vreau tot pachetul — 15,90€
+            Da, vreau tot pachetul — 9,90€
           </button>
           <button
             onClick={onDecline}
@@ -255,26 +279,48 @@ export default function App() {
       </section>
 
       {/* Modules — Ce vei primi */}
-      <section className="py-16 px-4 bg-[#FAF7F2] border-t border-[#0F5C56]/10">
-        <div className="max-w-5xl mx-auto">
-          <div className="text-center mb-10">
-            <span className="px-3.5 py-1 bg-[#0F5C56]/10 text-[#0F5C56] rounded-full text-xs font-semibold uppercase tracking-wider">Conținut complet</span>
-            <h2 className="text-2xl md:text-4xl font-bold font-heading text-[#0F5C56] mt-3">Ce vei primi</h2>
-            <p className="text-slate-600 mt-4 max-w-2xl mx-auto leading-relaxed">
-              12 capitole practice, organizate clar, gata de citit de pe telefon oricând ai nevoie.
+      <section className="py-20 px-4 bg-[#FAF7F2] border-t border-[#0F5C56]/10 relative">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-14">
+            <span className="inline-flex items-center gap-1.5 px-4 py-1.5 bg-[#0F5C56]/10 text-[#0F5C56] rounded-full text-xs font-bold uppercase tracking-widest border border-[#0F5C56]/15 shadow-sm">
+              <BookOpen className="w-3.5 h-3.5 text-[#0F5C56]" />
+              Conținut complet
+            </span>
+            <h2 className="text-3xl md:text-5xl font-bold font-heading text-[#0F5C56] mt-4 tracking-tight">
+              Ce vei primi în Ghid
+            </h2>
+            <p className="text-slate-600 mt-4 max-w-2xl mx-auto text-base md:text-lg leading-relaxed">
+              22 capitole practice, organizate clar, gata de citit de pe telefon oricând ai nevoie.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {modules.map((mod) => {
               const Icon = mod.icon;
               return (
-                <div key={mod.id} className="p-6 bg-white rounded-2xl border border-[#0F5C56]/10 hover:border-[#0F5C56]/30 hover:shadow-lg shadow-sm transition-all duration-300">
-                  <div className={`p-3 rounded-2xl border ${mod.color} shadow-sm inline-flex`}>
-                    <Icon className="w-6 h-6" />
+                <div
+                  key={mod.id}
+                  className="group relative p-6 bg-white rounded-3xl border border-[#0F5C56]/12 hover:border-[#0F5C56]/35 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between"
+                >
+                  <div>
+                    {/* Header: Icon Box + Chapter Badge */}
+                    <div className="flex items-center justify-between gap-4 mb-5">
+                      <div className={`w-12 h-12 rounded-2xl bg-gradient-to-br ${mod.bgGradient} border ${mod.border} shadow-sm group-hover:scale-110 group-hover:shadow-md transition-all duration-300 flex items-center justify-center shrink-0`}>
+                        <Icon className={`w-6 h-6 ${mod.iconColor}`} />
+                      </div>
+                      <span className="text-[11px] font-extrabold tracking-widest text-[#0F5C56]/70 bg-[#FAF7F2] px-3 py-1 rounded-full border border-[#0F5C56]/12 uppercase shadow-2xs">
+                        Cap. {mod.chapter}
+                      </span>
+                    </div>
+
+                    {/* Content */}
+                    <h3 className="font-bold font-heading text-lg text-[#0F5C56] group-hover:text-[#C1793A] transition-colors duration-200 leading-snug">
+                      {mod.title}
+                    </h3>
+                    <p className="text-xs md:text-sm text-slate-600 mt-2.5 leading-relaxed">
+                      {mod.desc}
+                    </p>
                   </div>
-                  <h4 className="font-bold font-heading text-base text-[#0F5C56] mt-4">{mod.title}</h4>
-                  <p className="text-xs text-slate-600 mt-2 leading-relaxed">{mod.desc}</p>
                 </div>
               );
             })}
@@ -412,7 +458,7 @@ export default function App() {
                 <div className="space-y-0 border-t border-[#0F5C56]/10">
                   <div className="flex items-center gap-3 py-3.5 border-b border-[#0F5C56]/10">
                     <CheckCircle className="w-4 h-4 text-[#7A9B76] shrink-0" />
-                    <span className="text-slate-700 text-xs font-medium">Ghidul complet — 50+ pagini, 12 capitole</span>
+                    <span className="text-slate-700 text-xs font-medium">Ghidul complet — 50+ pagini, 22 capitole</span>
                   </div>
                   {['Frazar de urgență (IT / ES / FR)', 'CV și scrisoare de prezentare', 'Jurnal zilnic de îngrijire', 'Checklist de urgență de printat'].map((item) => (
                     <div key={item} className="flex items-center gap-3 py-3.5 border-b border-[#0F5C56]/10 text-slate-400 line-through">
@@ -424,8 +470,8 @@ export default function App() {
               </div>
               <div className="mt-8 pt-6 border-t border-[#0F5C56]/10">
                 <div className="text-center mb-6">
-                  <span className="text-xs text-red-500 font-bold line-through block">de 24,90€ pentru</span>
-                  <span className="text-4xl md:text-5xl font-black font-heading text-[#0F5C56] block mt-1">12,90€</span>
+                  <span className="text-xs text-red-500 font-bold line-through block">de 19,90€ pentru</span>
+                  <span className="text-4xl md:text-5xl font-black font-heading text-[#0F5C56] block mt-1">6,90€</span>
                   <span className="text-xs text-slate-500 block font-medium mt-1">plată unică</span>
                 </div>
                 <button onClick={handleBasicClick} className="w-full py-4 bg-[#0F5C56] hover:bg-[#0b4743] text-white font-bold font-heading rounded-2xl shadow-md transition-all text-sm tracking-wider uppercase cursor-pointer">
@@ -455,7 +501,7 @@ export default function App() {
                 <div className="space-y-0 border-t border-[#0F5C56]/10">
                   <div className="flex items-center gap-3 py-3.5 border-b border-[#0F5C56]/10">
                     <CheckCircle className="w-4 h-4 text-[#7A9B76] shrink-0" />
-                    <span className="text-slate-800 text-xs font-bold">Ghidul complet — 50+ pagini, 12 capitole</span>
+                    <span className="text-slate-800 text-xs font-bold">Ghidul complet — 50+ pagini, 22 capitole</span>
                   </div>
                   {bonuses.map((b) => (
                     <div key={b.id} className="flex items-center gap-3 py-3.5 border-b border-[#0F5C56]/10">
@@ -476,9 +522,9 @@ export default function App() {
               <div className="mt-8 pt-6 border-t border-[#0F5C56]/10">
                 <div className="text-center mb-6">
                   <span className="text-xs text-red-500 font-bold line-through block">de 91€ pentru</span>
-                  <span className="text-4xl md:text-5xl font-black font-heading text-[#C1793A] block mt-1">19,90€</span>
+                  <span className="text-4xl md:text-5xl font-black font-heading text-[#C1793A] block mt-1">14,90€</span>
                   <span className="text-xs text-slate-500 block font-medium mt-1">plată unică</span>
-                  <span className="text-xs text-[#7A9B76] font-bold block mt-2">● Economisești 71,10€</span>
+                  <span className="text-xs text-[#7A9B76] font-bold block mt-2">● Economisești 76,10€</span>
                 </div>
                 <button onClick={() => triggerCheckout('complete')} className="w-full py-4 bg-[#C1793A] hover:bg-[#a8662e] text-white font-bold font-heading rounded-2xl shadow-lg transition-all text-sm tracking-wider uppercase cursor-pointer">
                   Vreau Pachetul Complet
